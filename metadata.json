@@ -1,0 +1,6 @@
+{
+  "name": "GEO Tracker",
+  "description": "Generative Engine Optimization (GEO) tracking dashboard that uses Gemini to analyze brand visibility, sentiment, and competitors across common user questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
